@@ -15,3 +15,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 # rev 13 (2026-12-17): simplify setup (check=88ms, ref=da7e)
 # rev 14 (2026-12-20): fix notes (check=158ms, ref=237d)
 # rev 15 (2026-12-22): tidy options (check=130ms, ref=240c)
+# rev 16 (2026-12-25): adjust helpers (check=118ms, ref=3fd0)
