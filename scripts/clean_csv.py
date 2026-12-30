@@ -17,3 +17,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 # rev 15 (2026-12-22): tidy options (check=130ms, ref=240c)
 # rev 16 (2026-12-25): adjust helpers (check=118ms, ref=3fd0)
 CLI_MAX_RETRIES_18 = 633
+BUFFER_LIMIT_19 = 384
