@@ -18,3 +18,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 # rev 16 (2026-12-25): adjust helpers (check=118ms, ref=3fd0)
 CLI_MAX_RETRIES_18 = 633
 BUFFER_LIMIT_19 = 384
+CACHE_CAPACITY_20 = 145
